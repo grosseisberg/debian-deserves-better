@@ -2,6 +2,9 @@
 
 **The universal operating system. With a website from a very specific year.**
 
+An unofficial, modern redesign of the Debian website (debian.org): a fast, minimalist frontend with
+Debian package search, dark mode and direct ISO downloads, written in Rust.
+
 Debian can keep a server running for a decade without a reboot. Its website looks like it has been
 running for two without anyone looking at it. So here is another one: same content, same servers,
 new face.

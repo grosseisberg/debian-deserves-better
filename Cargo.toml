@@ -5,6 +5,7 @@ edition = "2024"
 rust-version = "1.91"
 description = "A modern, unofficial frontend for Debian's website and packages"
 license = "GPL-3.0-or-later"
+keywords = ["debian", "linux", "website", "redesign", "frontend"]
 repository = "https://github.com/grosseisberg/debian-deserves-better"
 
 [dependencies]
