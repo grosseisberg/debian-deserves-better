@@ -1,13 +1,44 @@
 # Debian Deserves Better
 
-A minimalist, fast frontend for [Debian](https://www.debian.org/). Same content, same servers, new face.
+**The universal operating system. With a website from a very specific year.**
 
-![The home page: the white Debian swirl on deep red with a download button](docs/home.png)
+Debian can keep a server running for a decade without a reboot. Its website looks like it has been
+running for two without anyone looking at it. So here is another one: same content, same servers,
+new face.
+
+It took **20 minutes**. Take your time, though. We know how you feel about
+release dates.
+
+| Before | After 20 minutes |
+|---|---|
+| ![debian.org today: small blue links, a photo carousel and a download button on top of the logo](docs/old.png) | ![The new home page: the white Debian swirl on deep red with one download button](docs/home.png) |
+
+Yes, on the left the download button really does sit on top of the logo.
+
+## What 20 minutes gets you
 
 - **Every page of debian.org**, live and in all its languages, in a clean and readable design.
 - **Package search while you type**, across stable, testing and unstable.
 - **One-click download** of the current release, straight from Debian, with its checksum.
 - Works on phones, in dark mode and without JavaScript. No trackers.
+
+| Search | A package |
+|---|---|
+| ![Search results for "video editor"](docs/search.png) | ![The page of the package gimp](docs/package.png) |
+| **Download** | **Dark mode** |
+| ![The download page](docs/download.png) | ![Reasons to use Debian, in dark mode](docs/dark.png) |
+
+<p align="center"><img src="docs/phone.png" width="260" alt="The home page on a phone"><br>It also fits on a phone. They are quite popular now.</p>
+
+## Dear Debian
+
+You maintain about 70,000 packages. You can maintain one stylesheet.
+
+We are sure you can do much better than this. That is the point: please do. Take the code, take
+the idea, or take offense and build something nicer out of spite. All three outcomes are fine.
+
+The jokes are about the website. The operating system is excellent, which is what makes the
+website so funny.
 
 ## Run it
 
