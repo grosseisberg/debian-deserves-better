@@ -40,16 +40,34 @@ the idea, or take offense and build something nicer out of spite. All three outc
 The jokes are about the website. The operating system is excellent, which is what makes the
 website so funny.
 
-## Run it
+## Try it on your computer
 
-You need [Rust](https://rustup.rs/) 1.91 or newer and a C compiler.
+**1. Install the tools.** On Debian 13 or Ubuntu 24.04 and newer:
 
 ```
+sudo apt install git build-essential rustup
+rustup default stable
+```
+
+Debian's own `rustc` is too old for this project (it needs 1.91), hence `rustup`. On other
+systems, install git, a C compiler and [Rust](https://rustup.rs/).
+
+**2. Get the code and start it.**
+
+```
+git clone https://github.com/grosseisberg/debian-deserves-better.git
+cd debian-deserves-better
 cargo run --release
 ```
 
-Then open <http://127.0.0.1:8080>. The first start downloads the package lists (about 35 MB);
-search works once they are there.
+**3. Open <http://127.0.0.1:8080>.**
+
+The first build takes a minute or so. Pages work right away; package search needs another minute or
+two on the first start, while it downloads Debian's package lists (about 35 MB). Press Ctrl+C to stop.
+
+**Port already in use?** Choose another one: `ADDRESS=127.0.0.1:9000 cargo run --release`
+
+**Remove it:** delete the folder and `~/.cache/debian-deserves-better`. Nothing else is installed.
 
 | Variable | Meaning | Default |
 |---|---|---|
