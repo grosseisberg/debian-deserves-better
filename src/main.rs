@@ -231,7 +231,7 @@ async fn asset(Path(file): Path<String>) -> Response {
 /// Every other address is a page of www.debian.org.
 async fn site(State(app): Shared, uri: Uri, headers: HeaderMap) -> Response {
     let path = uri.path();
-    // "about.tr.html" is a choice of language: remember it for the next pages.
+    // "about.fr.html" is a choice of language: remember it for the next pages.
     let chosen = path
         .strip_suffix(".html")
         .and_then(|path| path.rsplit_once('.'))
@@ -328,12 +328,12 @@ mod tests {
         assert_eq!(language(&headers), "en");
         headers.insert(
             header::ACCEPT_LANGUAGE,
-            "xx, tr-TR;q=0.9, en;q=0.8".parse().unwrap(),
+            "xx, fr-FR;q=0.9, en;q=0.8".parse().unwrap(),
         );
-        assert_eq!(language(&headers), "tr");
+        assert_eq!(language(&headers), "fr");
         headers.insert(header::COOKIE, "a=b; language=pt-br".parse().unwrap());
         assert_eq!(language(&headers), "pt-br");
         headers.insert(header::COOKIE, "language=evil".parse().unwrap());
-        assert_eq!(language(&headers), "tr");
+        assert_eq!(language(&headers), "fr");
     }
 }

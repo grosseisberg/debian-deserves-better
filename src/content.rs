@@ -195,7 +195,7 @@ mod tests {
     #[test]
     fn keeps_the_content_and_drops_frame_and_scripts() {
         let page = parse(
-            r##"<html lang="tr"><title>Debian -- Hakkında </title><body>
+            r##"<html lang="fr"><title>Debian -- À propos </title><body>
             <div id="header">old</div>
             <div id="content"><h1 id="t" onclick="x()">Hi</h1><script>bad()</script>
             <a href="../News/">n</a><img src="../Pics/a.png"><img src="https://evil.example/t.gif">
@@ -206,7 +206,7 @@ mod tests {
         );
         assert_eq!(
             (page.title.as_str(), page.language.as_str()),
-            ("Hakkında", "tr")
+            ("À propos", "fr")
         );
         assert!(
             page.html.contains(r#"href="/News/""#) && page.html.contains(r#"src="/Pics/a.png""#)
