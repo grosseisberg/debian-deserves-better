@@ -1,0 +1,25 @@
+[package]
+name = "debian-deserves-better"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.91"
+description = "A modern, unofficial frontend for Debian's website and packages"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/grosseisberg/debian-deserves-better"
+
+[dependencies]
+ammonia = "4"
+axum = "0.8"
+flate2 = "1"
+liblzma = { version = "0.4", features = ["static"] }
+maud = "0.27"
+moka = { version = "0.12", features = ["future"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "http2", "gzip"] }
+scraper = "0.24"
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "fs", "time", "sync", "signal"] }
+tower-http = { version = "0.6", features = ["compression-gzip", "compression-br"] }
+url = "2"
+
+[profile.release]
+strip = true
